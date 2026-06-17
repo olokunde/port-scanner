@@ -26,7 +26,7 @@ python port_scanner.py
 ## Example
 
 ```text
-Enter target IP or hostname: 127.0.0.1
+Enter target IP or hostname: 126.1.2.1
 Enter start port: 20
 Enter end port: 100
 
